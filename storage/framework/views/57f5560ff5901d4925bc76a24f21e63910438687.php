@@ -1,0 +1,102 @@
+<?php $__env->startSection('content'); ?>
+
+<div class="section-header shadow-none">
+    <h1><?php echo e(__('Staffs')); ?></h1>
+    <div class="section-header-breadcrumb">
+        <div class="breadcrumb-item active"><a href="<?php echo e(route('dashboard')); ?>"><?php echo e(__('Dashboard')); ?></a></div>
+        <div class="breadcrumb-item"><?php echo e(__('List of Staffs')); ?></div>
+    </div>
+</div>
+
+<div class="section-body">
+    <div class="row">
+        <div class="col-12">
+            <?php echo $__env->make('common.demo', \Illuminate\Support\Arr::except(get_defined_vars(), ['__data', '__path']))->render(); ?>
+            <?php echo $__env->make('common.errors', \Illuminate\Support\Arr::except(get_defined_vars(), ['__data', '__path']))->render(); ?>
+            <div class="card">
+                <div class="card-header">
+                    
+                    <small id='main'>
+                        <a href="<?php echo e(route('staff.create')); ?>"
+                            class="btn btn-custom  float-right add_button"><?php echo e(__('Add')); ?></a>
+                    </small>
+                </div>
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <?php if(!count($users)): ?>
+                        <div class="empty-state pt-3" data-height="400">
+                            <div class="empty-state-icon bg-danger">
+                                <i class="fas fa-question"></i>
+                            </div>
+                            <h2><?php echo e(__('No data found')); ?> !!</h2>
+                            <p class="lead">
+                                <?php echo e(__('Sorry we cant find any data, to get rid of this message, make at least 1 entry')); ?>.
+                            </p>
+                            <a href="<?php echo e(route('staff.create')); ?>"
+                                class="btn btn-custom mt-4"><?php echo e(__('Create new One')); ?></a>
+                        </div>
+                        <?php else: ?>
+                        <table class="table table-striped" id="table-1">
+                            <thead>
+                                <tr class="text-center text-capitalize">
+                                <th><a  class ="text-secondary text-decoration-none font-weight-bold" href="<?php echo e(route('get_staffs',['name' => 'name' ,'order'=>$sort_order])); ?>"><?php echo e(__('Name')); ?> 
+                                        <span> <?php if($sort_order =='asc'): ?> 
+                                                <i  class=" fa fa-sort-alpha-up mt-1 float-right  "></i>
+                                                    <?php else: ?>
+                                                    <i  class=" mt-1 float-right   fa fa-sort-alpha-down  "></i>
+                                                    <?php endif; ?>
+                                        </span></a></th>
+                                        <th><a  class ="text-secondary text-decoration-none font-weight-bold" href="<?php echo e(route('get_staffs',['name' => 'email' ,'order'=>$sort_order])); ?>"><?php echo e(__('Email')); ?> 
+                                        <span> <?php if($sort_order =='asc'): ?> 
+                                                <i  class=" fa fa-sort-alpha-up mt-1 float-right  "></i>
+                                                    <?php else: ?>
+                                                    <i  class=" mt-1 float-right   fa fa-sort-alpha-down  "></i>
+                                                    <?php endif; ?>
+                                        </span></a></th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <?php $__currentLoopData = $users; $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $user): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); ?>
+                                <tr>
+                                    <td><?php echo e($user->name); ?></td>
+                                    <td><?php echo e($user->email); ?> </td>
+                                    <td class="justify-content-center form-inline">
+                                        <a href="<?php echo e(route('staff.show', [$user->id])); ?>"
+                                            class="btn btn-sm bg-transparent"><i class="fas fa-eye text-primary"
+                                                aria-hidden="true" title="<?php echo e(__('Edit')); ?>"></i></a>
+                                        <a href="<?php echo e(route('staff.edit', [$user->id])); ?>"
+                                            class="btn btn-sm bg-transparent"><i class="far fa-edit text-primary"
+                                                aria-hidden="true" title="<?php echo e(__('Edit')); ?>"></i></a>
+                                        <form action="<?php echo e(route('staff.destroy', [$user->id])); ?>" method="POST">
+                                            <?php echo method_field('DELETE'); ?>
+                                            <?php echo csrf_field(); ?>
+                                            <button class="btn btn-sm bg-transparent"
+                                                onclick="return confirm('Are you sure?')">
+                                                <i class="fa fa-trash text-danger" aria-hidden="true"
+                                                    title="<?php echo e(__('Delete')); ?>"></i>
+                                            </button>
+                                        </form>
+                                    </td>
+                                </tr>
+                                <?php endforeach; $__env->popLoop(); $loop = $__env->getLastLoop(); ?>
+                            </tbody>
+                        </table>
+                        <?php endif; ?>
+                        <br>
+                        <?php echo e($users->appends($request->all())->links("pagination::bootstrap-4")); ?>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<?php $__env->stopSection(); ?>
+<?php echo $__env->make( 
+        ($theme =="white") ? 'layouts.white_theme':
+     ( ($theme =="red") ? 'layouts.red_theme':
+    (($theme =="green") ? 'layouts.green_theme':
+    (($theme =="black") ? 'layouts.black_theme':
+   ( ($theme =="blue") ?'layouts.blue_theme': 'layouts.yellow_theme' ))))
+    , \Illuminate\Support\Arr::except(get_defined_vars(), ['__data', '__path']))->render(); ?><?php /**PATH /home/u850774115/domains/suredesk.in/public_html/resources/views/staff/index.blade.php ENDPATH**/ ?>

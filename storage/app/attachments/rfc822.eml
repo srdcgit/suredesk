@@ -1,0 +1,256 @@
+Received: from smtp40.gate.iad3a ([172.27.255.56])
+	(using TLSv1.2 with cipher ECDHE-RSA-AES256-GCM-SHA384 (256/256 bits))
+	by proxy21.mail.iad3a.rsapps.net with LMTPS
+	id WMZDObRZvGUleQAASBQwCQ
+	(envelope-from <accounts@roshana.com.au>)
+	for <itsupport@roshana.com.au>; Thu, 01 Feb 2024 21:55:48 -0500
+Received: from proxy21.mail.iad3a.rsapps.net ([172.27.255.56])
+	by director15.mail.iad3b.rsapps.net with LMTP
+	id gCCjObRZvGUGWgAAP5S25w
+	(envelope-from <accounts@roshana.com.au>)
+	for <itsupport@roshana.com.au>; Thu, 01 Feb 2024 21:55:48 -0500
+Received: from [173.203.187.104] ([173.203.187.104:50982] helo=smtp104.iad3a.emailsrvr.com)
+	by smtp40.gate.iad3a.rsapps.net (envelope-from <accounts@roshana.com.au>)
+	(ecelerity 4.2.38.62370 r(:)) with ESMTPS (cipher=DHE-RSA-AES256-GCM-SHA384) 
+	id 43/AC-28845-4B95CB56; Thu, 01 Feb 2024 21:55:48 -0500
+Received: by smtp30.relay.iad3a.emailsrvr.com (Authenticated sender: accounts-AT-roshana.com.au) with ESMTPSA id 2F53456E1
+	for <itsupport@roshana.com.au>; Thu,  1 Feb 2024 21:55:45 -0500 (EST)
+Received: from director15.mail.iad3b.rsapps.net ([172.27.255.56])
+	by backend7.mail.iad3b.rsapps.net with LMTP
+	id cDjXObRZvGU0RAAACL2KkQ
+	(envelope-from <accounts@roshana.com.au>)
+	for <itsupport@roshana.com.au>; Thu, 01 Feb 2024 21:55:48 -0500
+From: <accounts@roshana.com.au>
+To: <itsupport@roshana.com.au>
+Subject: FW: Activity statements are available online [SEC=OFFICIAL:Sensitive]
+Date: Fri, 2 Feb 2024 10:55:43 +0800
+Message-ID: <356101da5583$51f490b0$f5ddb210$@roshana.com.au>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+	boundary="----=_NextPart_000_0625_01DA55C7.6BF56C70"
+X-Mailer: Microsoft Outlook 16.0
+X-Spam-Threshold: 95
+X-Spam-Score: 0
+X-Spam-Flag: NO
+X-Virus-Scanned: OK
+X-Orig-To: itsupport@roshana.com.au
+X-Originating-Ip: [173.203.187.104]
+Authentication-Results: smtp40.gate.iad3a.rsapps.net; iprev=pass policy.iprev="173.203.187.104"; spf=pass smtp.mailfrom="accounts@roshana.com.au" smtp.helo="smtp104.iad3a.emailsrvr.com"; dkim=pass header.d=roshana.com.au; dmarc=pass (p=quarantine; dis=none) header.from=roshana.com.au
+X-Suspicious-Flag: NO
+X-Classification-ID: 91934b44-c176-11ee-868e-5254003a14f9-1-1
+X-Spam-Exception: WHITELISTED
+X-Auth-ID: accounts@roshana.com.au
+Content-Language: en-au
+Thread-Index: AQGhqzZeVRGwWjWVAxF463aK92QRv7FnsBrQ
+X-MS-TNEF-Correlator: 000000006EFC2B9101279C4F9337AE324D3F1DE60700C3B68E10F77511CEB4CD00AA00BBB6E600000000000D0000D3D423BA8E132B469CE613A2BD4A44AC00000000852A0000
+
+This is a multipart message in MIME format.
+
+------=_NextPart_000_0625_01DA55C7.6BF56C70
+Content-Type: text/plain;
+	charset="us-ascii"
+Content-Transfer-Encoding: 7bit
+
+
+
+Kind Regards,
+Gabriel (Gabe) Armstrong [He/Him]
+Accounts Payable Officer
+
+ <http://www.roshana.com.au/>  
+
+21 Teddington Road, Burswood WA 6100
+Phone: +61 8 9279 9888
+Fax: +61 8 9279 2925
+Email: accounts@roshana.com.au <mailto:accounts@roshana.com.au> 
+www.roshana.com.au <http://www.roshana.com.au/> 
+
+ <https://www.facebook.com/roshanacare>
+<https://www.instagram.com/roshana_care/>
+<https://www.linkedin.com/company/roshana-care-group/>  
+ <https://www.roshana.com.au/services/ndis-services>  
+
+
+_____________________________________________
+From: System Administrator 
+Sent: Friday, February 2, 2024 10:42 AM
+To: accounts@roshana.com.au
+Subject: Undeliverable: Activity statements are available online
+[SEC=OFFICIAL:Sensitive]
+
+
+Your message did not reach some or all of the intended recipients.
+
+      Subject:	FW: Activity statements are available online
+[SEC=OFFICIAL:Sensitive]
+      Sent:	2/02/2024 10:42 AM
+
+The following recipient(s) cannot be reached:
+
+      'edwin.ngaginta@roshana.com.au' on 2/02/2024 10:42 AM
+            550 5.7.1 Your message has been rejected because you have been
+detected sending a virus.
+
+
+------=_NextPart_000_0625_01DA55C7.6BF56C70
+Content-Type: text/html;
+	boundary="----=_NextPart_000_3562_01DA55C6.60193040";
+	charset="us-ascii"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV=3D"Content-Type" CONTENT=3D"text/html; =
+charset=3Dus-ascii">
+<META NAME=3D"Generator" CONTENT=3D"MS Exchange Server version =
+16.0.17231.20036">
+<TITLE></TITLE>
+</HEAD>
+<BODY>
+<!-- Converted from text/rtf format -->
+<BR>
+<BR>
+
+<P DIR=3DLTR><SPAN LANG=3D"en-au"><FONT FACE=3D"Calibri">Kind =
+Regards,<BR>
+Gabriel (Gabe) Armstrong [He/Him]</FONT></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN></P>
+
+<P DIR=3DLTR><I><SPAN LANG=3D"en-au"><FONT FACE=3D"Calibri">Accounts =
+Payable Officer</FONT></SPAN></I></P>
+
+<P DIR=3DLTR><SPAN LANG=3D"en-au"></SPAN><A =
+HREF=3D"http://www.roshana.com.au/"><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN></A><SPAN LANG=3D"en-au"><FONT =
+COLOR=3D"#0000FF"></FONT></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au">&nbsp;</SPAN></P>
+
+<P DIR=3DLTR><SPAN LANG=3D"en-au"><FONT FACE=3D"Calibri">21 Teddington =
+Road, Burswood WA 6100</FONT></SPAN></P>
+
+<P DIR=3DLTR><B><SPAN LANG=3D"en-au"><FONT =
+FACE=3D"Calibri">Phone:</FONT></SPAN></B><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"><FONT FACE=3D"Calibri"> +61 8 =
+9279 9888</FONT></SPAN></P>
+
+<P DIR=3DLTR><B><SPAN LANG=3D"en-au"><FONT =
+FACE=3D"Calibri">Fax:</FONT></SPAN></B><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"><FONT FACE=3D"Calibri"> +61 8 9279 2925</FONT></SPAN></P>
+
+<P DIR=3DLTR><B><SPAN LANG=3D"en-au"><FONT =
+FACE=3D"Calibri">Email:</FONT></SPAN></B><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"><FONT =
+FACE=3D"Calibri"></FONT></SPAN><SPAN LANG=3D"en-au"> </SPAN><A =
+HREF=3D"mailto:accounts@roshana.com.au"><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"><U></U></SPAN><U><SPAN LANG=3D"en-au"><FONT =
+COLOR=3D"#0563C1" =
+FACE=3D"Calibri">accounts@roshana.com.au</FONT></SPAN></U><SPAN =
+LANG=3D"en-au"></SPAN></A><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN></P>
+
+<P DIR=3DLTR><SPAN LANG=3D"en-au"></SPAN><A =
+HREF=3D"http://www.roshana.com.au/"><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"><U></U></SPAN><U><SPAN =
+LANG=3D"en-au"><FONT COLOR=3D"#0563C1" =
+FACE=3D"Calibri">www.roshana.com.au</FONT></SPAN></U><SPAN =
+LANG=3D"en-au"></SPAN></A><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN></P>
+
+<P DIR=3DLTR><SPAN LANG=3D"en-au"></SPAN><A =
+HREF=3D"https://www.facebook.com/roshanacare"><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN></A><SPAN =
+LANG=3D"en-au"><FONT COLOR=3D"#0000FF"></FONT></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<FONT =
+FACE=3D"Calibri"></FONT></SPAN><SPAN LANG=3D"en-au"> </SPAN><A =
+HREF=3D"https://www.instagram.com/roshana_care/"><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN></A><SPAN =
+LANG=3D"en-au"><FONT COLOR=3D"#0000FF"></FONT></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"> =
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</SPAN><SPAN LANG=3D"en-au"></SPAN><A =
+HREF=3D"https://www.linkedin.com/company/roshana-care-group/"><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN></A><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"> </SPAN></P>
+
+<P DIR=3DLTR><SPAN LANG=3D"en-au"></SPAN><A =
+HREF=3D"https://www.roshana.com.au/services/ndis-services"><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN></A><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au">&nbsp;</SPAN></P>
+<BR>
+
+<P DIR=3DLTR><SPAN LANG=3D"en-us"><FONT =
+FACE=3D"Calibri">_____________________________________________<BR>
+</FONT></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"><B></B></SPAN><B><SPAN =
+LANG=3D"en-us"><FONT FACE=3D"Calibri">From:</FONT></SPAN></B><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-us"><FONT FACE=3D"Calibri"> =
+System Administrator<BR>
+</FONT></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"><B></B></SPAN><B><SPAN =
+LANG=3D"en-us"><FONT FACE=3D"Calibri">Sent:</FONT></SPAN></B><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-us"><FONT FACE=3D"Calibri"> =
+Friday, February 2, 2024 10:42 AM<BR>
+</FONT></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"><B></B></SPAN><B><SPAN =
+LANG=3D"en-us"><FONT FACE=3D"Calibri">To:</FONT></SPAN></B><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-us"><FONT FACE=3D"Calibri"> =
+accounts@roshana.com.au<BR>
+</FONT></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"><B></B></SPAN><B><SPAN =
+LANG=3D"en-us"><FONT FACE=3D"Calibri">Subject:</FONT></SPAN></B><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-au"></SPAN><SPAN =
+LANG=3D"en-au"></SPAN><SPAN LANG=3D"en-us"><FONT FACE=3D"Calibri"> =
+Undeliverable: Activity statements are available online =
+[SEC=3DOFFICIAL:Sensitive]</FONT></SPAN></P>
+<BR>
+
+<P DIR=3DLTR><SPAN LANG=3D"en-au"><FONT FACE=3D"Consolas">Your message =
+did not reach some or all of the intended recipients.</FONT></SPAN></P>
+
+<P DIR=3DLTR><SPAN LANG=3D"en-au"><FONT =
+FACE=3D"Consolas">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Subject:&nbsp; FW: =
+Activity statements are available online =
+[SEC=3DOFFICIAL:Sensitive]</FONT></SPAN></P>
+
+<P DIR=3DLTR><SPAN LANG=3D"en-au"><FONT =
+FACE=3D"Consolas">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; =
+Sent:&nbsp;&nbsp;&nbsp;&nbsp; 2/02/2024 10:42 AM</FONT></SPAN></P>
+
+<P DIR=3DLTR><SPAN LANG=3D"en-au"><FONT FACE=3D"Consolas">The following =
+recipient(s) cannot be reached:</FONT></SPAN></P>
+
+<P DIR=3DLTR><SPAN LANG=3D"en-au"><FONT =
+FACE=3D"Consolas">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; =
+'edwin.ngaginta@roshana.com.au' on 2/02/2024 10:42 AM</FONT></SPAN></P>
+
+<P DIR=3DLTR><SPAN LANG=3D"en-au"><FONT =
+FACE=3D"Consolas">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&=
+nbsp;&nbsp; 550 5.7.1 Your message has been rejected because you have =
+been detected sending a virus.</FONT></SPAN></P>
+
+</BODY>
+</HTML>
+------=_NextPart_000_0625_01DA55C7.6BF56C70--
